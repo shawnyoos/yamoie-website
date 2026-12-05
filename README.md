@@ -23,6 +23,7 @@ Expected project URL: <https://shawnyoos.github.io/yamoie-website/>
 - `index.html`: English landing page and product/company information.
 - `styles.css`: Responsive layout and CSS-drawn illustrations.
 - `favicon.svg`: Local vector site icon.
+- `yamoie-miniprogram-code.png`: Official live Mini Program code downloaded from the WeChat backend. Keep the full image and white margin intact; do not recreate it as a generic QR code.
 - `.nojekyll`: Static GitHub Pages marker.
 
 Only public website files belong in this repository. The private YAMOIE Mini Program repository and its source code are separate and unchanged.
