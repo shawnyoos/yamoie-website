@@ -3,11 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f6f2">
+    <meta name="theme-color" content="#ffffff">
     <meta name="description" content="Meet YAMOIE, a WeChat Mini Program for quick, on-device photo editing. Crop, add filters and text, and make collages without installing another app.">
     <title>YAMOIE — A little edit. A lot of you.</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -27,26 +28,26 @@
       <section class="hero wrap" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> SMALL EDITS. EVERYDAY MOMENTS.</p>
-          <h1 id="hero-title">A little edit.<br>A lot of <span class="you">you<svg viewBox="0 0 180 18" preserveAspectRatio="none" aria-hidden="true"><path d="M4 12C46 1 122 2 176 9M30 16c42-7 91-8 128-5"/></svg></span>.</h1>
+          <h1 id="hero-title">A little edit.<br>A lot of <span class="you">you.</span></h1>
           <p class="hero-description">Meet <strong>YAMOIE</strong>. Your everyday photo editor, right inside WeChat. Crop, filter, add text, and make collages — all on your device.</p>
-          <a class="button button-dark" href="#try-yamoie">Find us on WeChat <span aria-hidden="true">↗</span></a>
+          <a class="button button-dark" href="./yamoie-miniprogram-code.png" data-open-code aria-haspopup="dialog" aria-controls="wechat-code-dialog">Find us on WeChat <span aria-hidden="true">↗</span></a>
           <p class="live-note">Now live on WeChat — search 'YAMOIE' in WeChat to try it.</p>
           <div class="hero-meta"><span>WeChat Mini Program</span><span class="meta-divider" aria-hidden="true"></span><span>No extra app to install</span></div>
         </div>
 
         <figure class="hero-figure" aria-labelledby="illustration-caption">
-          <div class="art-stage" aria-hidden="true">
-            <div class="stage-grid"></div>
-            <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">+</span>
-            <div class="back-photo"><div class="landscape landscape-peach"><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span></div></div>
-            <div class="main-photo">
-              <div class="photo-topline"><span class="mini-brand">Y</span><span>A NEW PERSPECTIVE</span><span>↗</span></div>
-              <div class="landscape landscape-main"><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span><span class="landscape-caption">little things,<br>lovely days.</span><i class="crop-corner corner-tl"></i><i class="crop-corner corner-tr"></i><i class="crop-corner corner-bl"></i><i class="crop-corner corner-br"></i></div>
-              <div class="photo-bottomline"><span>MAKE IT YOURS</span><span>✳</span></div>
+          <div class="gallery-stage" aria-hidden="true">
+            <div class="tilt-wall">
+              <div class="gallery-card poster-card"><span class="poster-star">✳</span><span>Hello,<br>today.</span><small>A LITTLE CREATIVE FREEDOM</small></div>
+              <div class="gallery-card landscape-card"><div class="landscape"><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span></div><span>A NEW PERSPECTIVE ↗</span></div>
+              <div class="gallery-card type-card"><span>the<br>little<br>things.</span><small>MAKE ROOM FOR THEM</small></div>
+              <div class="gallery-card mini-collage-card"><div class="collage-demo"><div><span class="collage-flower">✳</span></div><div><div class="landscape"><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span></div></div><div><span class="collage-circle"></span></div><div>good<br><em>together.</em></div></div><small>MORE MOMENTS. ONE FRAME.</small></div>
+              <div class="gallery-card blue-card"><small>YAMOIE / EVERYDAY MOMENTS</small><div class="landscape"><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span></div><span>Your kind<br>of lovely.</span></div>
+              <div class="gallery-card pink-card"><span>MAKE<br>IT<br>YOURS.</span><small>A LITTLE EDIT GOES A LONG WAY</small></div>
+              <div class="gallery-card landscape-card peach-card"><div class="landscape"><span class="sun"></span><span class="hill hill-back"></span><span class="hill hill-front"></span></div><span>ANOTHER WAY TO SEE IT</span></div>
+              <div class="gallery-card type-card mint-card"><span>good<br>together.</span><span class="poster-star">✳</span></div>
+              <div class="gallery-card poster-card lilac-card"><span class="poster-star">✳</span><span>Oh,<br>happy day.</span></div>
             </div>
-            <span class="floating-label label-edit"><svg viewBox="0 0 24 24" fill="none"><path d="m15 5 4 4M5 19l4-1L20 7a2.8 2.8 0 0 0-4-4L5 14l-1 6 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>A little creative freedom</span>
-            <span class="floating-label label-local"><span class="local-icon">✓</span> Edited on your device</span>
-            <div class="palette"><span></span><span></span><span></span><span></span><span></span></div>
           </div>
           <figcaption id="illustration-caption">A little imagination, not a product screenshot. All artwork is CSS-drawn.</figcaption>
         </figure>
@@ -94,19 +95,29 @@
           <span class="try-spark" aria-hidden="true">✳</span>
           <p class="eyebrow">YOUR NEXT EDIT IS ALREADY CLOSE</p>
           <h2 id="try-title">See your photos<br>a little differently.</h2>
-          <p>Scan the Mini Program code with WeChat.<br>Or search <strong>YAMOIE</strong> in WeChat.</p>
-          <figure class="miniprogram-code">
-            <a class="code-image-link" href="./yamoie-miniprogram-code.png" aria-label="Open the full-size YAMOIE Mini Program code">
-              <img src="./yamoie-miniprogram-code.png" alt="Official WeChat Mini Program code for YAMOIE, named 易图处理助手 in WeChat." width="430" height="430" loading="lazy" decoding="async">
-            </a>
-            <figcaption>WeChat Mini Program · <span lang="zh-CN">易图处理助手</span></figcaption>
-          </figure>
-          <a class="code-open-link" href="./yamoie-miniprogram-code.png">Open full-size code <span aria-hidden="true">↗</span></a>
-          <p class="code-help">On your phone? Open the code, then touch and hold the image to save it to your photos. In WeChat Scan, choose the saved code from your album.</p>
+          <p>Open our Mini Program code to scan with WeChat.<br>Or search <strong>YAMOIE</strong> in WeChat.</p>
+          <a class="button button-dark code-entry" href="./yamoie-miniprogram-code.png" data-open-code aria-haspopup="dialog" aria-controls="wechat-code-dialog">Show WeChat code <span aria-hidden="true">↗</span></a>
           <span class="try-note">Available now as a WeChat Mini Program</span>
         </div>
       </section>
     </main>
+
+    <dialog class="code-dialog" id="wechat-code-dialog" aria-labelledby="code-dialog-title" aria-describedby="code-dialog-description">
+      <form method="dialog" class="dialog-close-form">
+        <button class="dialog-close" type="submit" aria-label="Close WeChat code" autofocus><span aria-hidden="true">×</span></button>
+      </form>
+      <p class="eyebrow">YAMOIE ON WECHAT</p>
+      <h2 id="code-dialog-title">Your next edit starts here.</h2>
+      <p class="dialog-description" id="code-dialog-description">Scan with WeChat to open the Mini Program.</p>
+      <figure class="miniprogram-code">
+        <a class="code-image-link" href="./yamoie-miniprogram-code.png" aria-label="Open the full-size YAMOIE Mini Program code">
+          <img src="./yamoie-miniprogram-code.png" alt="Official WeChat Mini Program code for YAMOIE, named 易图处理助手 in WeChat." width="430" height="430" decoding="async">
+        </a>
+        <figcaption>WeChat Mini Program · <span lang="zh-CN">易图处理助手</span></figcaption>
+      </figure>
+      <a class="code-open-link" href="./yamoie-miniprogram-code.png">Open full-size code <span aria-hidden="true">↗</span></a>
+      <p class="code-help">On your phone? Open the code, then touch and hold the image to save it to your photos. In WeChat Scan, choose the saved code from your album.</p>
+    </dialog>
 
     <footer class="site-footer wrap" id="contact">
       <div class="footer-top"><a class="wordmark" href="#" aria-label="YAMOIE home"><svg class="brand-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="10" fill="currentColor"/><path d="m10 9 6 8 6-8M16 17v7" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>YAMOIE</a><div class="footer-contact"><p>Questions, feedback, or just a hello?</p><a href="mailto:shawnyang189@gmail.com">shawnyang189@gmail.com <span aria-hidden="true">↗</span></a></div></div>
