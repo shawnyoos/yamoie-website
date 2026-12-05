@@ -11,7 +11,7 @@
 .code-image-link{display:block;border-radius:4px}
 .miniprogram-code img{display:block;width:100%;height:auto}
 .miniprogram-code figcaption{font-size:9px;line-height:1.7;color:#5a6351;padding-top:9px}
-.code-save-link{display:inline-flex;gap:12px;align-items:center;font-size:11px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.code-save-link:hover{color:var(--orange)}
+.code-open-link{display:inline-flex;gap:12px;align-items:center;font-size:11px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.code-open-link:hover{color:var(--orange)}
 .try-inner>p.code-help{font-size:10px;max-width:310px;margin:14px auto 17px;line-height:1.8}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
